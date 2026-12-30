@@ -63,7 +63,7 @@ footer{background:var(--alt);color:var(--soft);font-size:.75rem;padding:24px 16p
 
 <svg width="0" height="0" style="position:absolute" id="defs"></svg>
 <script>
-// Liquid glass: bend the backdrop along each element's rim (Chromium only, others get frosted glass)
+
 function liquid(el){
   const w = el.offsetWidth, h = el.offsetHeight, r = h/2, bezel = h*.3;
   const c = document.createElement('canvas'); c.width = w; c.height = h;
@@ -90,7 +90,6 @@ if (navigator.userAgentData){
   build(); addEventListener('resize', build);
 }
 
-// Jelly drag: the glass follows with resistance, stretches, then springs back
 const now = {x:0,y:0,sx:1,sy:1}, vel = {x:0,y:0,sx:0,sy:0}, goal = {x:0,y:0,sx:1,sy:1};
 let start = null, frame = null;
 const rubber = (d, max) => max * Math.tanh(d / (max * 3));
